@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T07:17:21.236Z",
+  "generatedAt": "2026-12-24T07:27:35.271Z",
   "sources": {
-    "indices": {"ok":true,"asOf":"2026-12-21","updatedAt":"2026-12-23T07:17:21.236Z"},
-    "treasury": {"ok":true,"asOf":"2026-12-21","updatedAt":"2026-12-23T07:17:21.236Z"},
-    "b3": {"ok":true,"asOf":"2026-12-22","updatedAt":"2026-12-23T07:17:21.236Z"},
-    "holidays": {"ok":true,"asOf":"2026-12-16","updatedAt":"2026-12-23T07:17:21.236Z"},
-    "crypto": {"ok":true,"asOf":"2026-12-23","updatedAt":"2026-12-23T07:17:21.236Z"}
+    "indices": {"ok":true,"asOf":"2026-12-22","updatedAt":"2026-12-24T07:27:35.271Z"},
+    "treasury": {"ok":true,"asOf":"2026-12-22","updatedAt":"2026-12-24T07:27:35.271Z"},
+    "b3": {"ok":true,"asOf":"2026-12-23","updatedAt":"2026-12-24T07:27:35.271Z"},
+    "holidays": {"ok":true,"asOf":"2026-12-16","updatedAt":"2026-12-24T07:27:35.271Z"},
+    "crypto": {"ok":true,"asOf":"2026-12-24","updatedAt":"2026-12-24T07:27:35.271Z"}
   }
 }
